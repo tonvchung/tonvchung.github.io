@@ -65,7 +65,6 @@ main { display: grid; min-height: calc(100dvh - 157px); padding-block: 56px 64px
 .project-links { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 20px; }
 .project-links a, .version-link { display: inline-flex; min-height: 44px; align-items: center; gap: 4px; }
 .project-links a { font-size: 13px; font-weight: 650; white-space: nowrap; }
-.store-pending { display: inline-flex; min-height: 44px; align-items: center; color: var(--muted); font-size: 13px; font-weight: 650; white-space: nowrap; }
 .version-link { flex: 0 0 auto; min-height: 32px; color: var(--muted); font-family: var(--font-mono); font-size: 11px; }
 /* Version text stays lightweight; store badges are no longer used here. */
 .site-footer { border-top: 1px solid var(--line); }
