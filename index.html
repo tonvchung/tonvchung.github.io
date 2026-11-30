@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8f8">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7f6">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171a1c">
-  <meta name="description" content="Tonvchung 的两个开源 Edge 扩展：Local API Studio 和结构化文档工作台。">
+  <meta name="description" content="Tonvchung 的三款浏览器扩展：Local API Studio、结构化文档工作台和稍后看-待办。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="Tonvchung — 两个顺手的 Edge 扩展">
-  <meta property="og:description" content="一个调试 API，一个整理 JSON / XML。无需登录，代码都在 GitHub。">
+  <meta property="og:title" content="Tonvchung — 三个顺手的浏览器扩展">
+  <meta property="og:description" content="API 调试、结构化文档整理，以及稍后看与待办。三个简单的小工具，让浏览器更顺手。">
   <meta property="og:url" content="https://www.tonv.cc/">
   <link rel="canonical" href="https://www.tonv.cc/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/home.css">
-  <title>Tonvchung — 两个顺手的 Edge 扩展</title>
+  <title>Tonvchung — 三个顺手的浏览器扩展</title>
 </head>
 <body id="top">
   <header class="site-header">
@@ -24,58 +24,78 @@
         <span>tonvchung</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
-        <a href="https://github.com/tonvchung" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/tonvchung" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
   <main id="projects">
-    <h1 class="sr-only">Tonvchung 的开源项目</h1>
-    <div class="project-list">
-      <article class="project" aria-labelledby="api-title">
-        <div class="project-heading">
-          <img src="./assets/local-api-studio.png" width="56" height="56" alt="Local API Studio 图标">
-          <div>
-            <h2 id="api-title">Local API Studio</h2>
-            <p>API 调试工具</p>
-          </div>
-        </div>
-        <p class="project-description">在 Edge 里发送 HTTP 请求，管理集合、环境变量和历史记录。支持请求前后脚本，也可以导入 Postman 数据。</p>
-        <div class="project-footer">
-          <div class="project-links">
-            <a href="https://github.com/tonvchung/local-api-studio" target="_blank" rel="noopener noreferrer">源代码 ↗</a>
-            <a href="https://chromewebstore.google.com/detail/local-api-studio/ljpcleiifdjhgiojmfcamfmehjnmnmjc" target="_blank" rel="noopener noreferrer">Chrome 商店 ↗</a>
-            <a href="https://microsoftedge.microsoft.com/addons/detail/local-api-studio/mjbkjnidkalfpkmahkbnmlcddomehkan" target="_blank" rel="noopener noreferrer">Edge 商店 ↗</a>
-          </div>
-          <a class="version-link" href="https://github.com/tonvchung/local-api-studio/releases/tag/v1.2.1" target="_blank" rel="noopener noreferrer">v1.2.1</a>
-        </div>
-      </article>
+    <div class="home-layout">
+      <h1 class="sr-only">Tonvchung 的浏览器扩展</h1>
 
-      <article class="project" aria-labelledby="document-title">
-        <div class="project-heading">
-          <img src="./assets/structured-document-workbench.png" width="56" height="56" alt="结构化文档工作台图标">
-          <div>
-            <h2 id="document-title">结构化文档工作台</h2>
-            <p>JSON / XML 格式化工具</p>
+      <section class="project-list" aria-label="三款浏览器扩展">
+        <article class="project" aria-labelledby="api-title">
+          <div class="project-heading">
+            <img src="./assets/local-api-studio.png" width="58" height="58" alt="Local API Studio 图标">
+            <div>
+              <h2 id="api-title">Local API Studio</h2>
+              <p>API 调试工具</p>
+            </div>
           </div>
-        </div>
-        <p class="project-description">粘贴 JSON、XML 或混着日志的文本，就能提取并格式化。支持文档树、搜索、复制，以及最近 20 次历史记录。</p>
-        <div class="project-footer">
-          <div class="project-links">
-            <a href="https://github.com/tonvchung/structured-document-workbench" target="_blank" rel="noopener noreferrer">源代码 ↗</a>
-            <a href="https://chromewebstore.google.com/detail/%E7%BB%93%E6%9E%84%E5%8C%96%E6%96%87%E6%A1%A3%E5%B7%A5%E4%BD%9C%E5%8F%B0/kefpohdppnnoelcfggbhepdanjodgpoc" target="_blank" rel="noopener noreferrer">Chrome 商店 ↗</a>
-            <a href="https://microsoftedge.microsoft.com/addons/detail/%E7%BB%93%E6%9E%84%E5%8C%96%E6%96%87%E6%A1%A3%E5%B7%A5%E4%BD%9C%E5%8F%B0/lgappabghgabcpnpbbliphfhdceioflp" target="_blank" rel="noopener noreferrer">Edge 商店 ↗</a>
+          <p class="project-description">发送 HTTP 请求，管理集合、环境变量和历史记录。支持请求前后脚本，也可以导入 Postman 数据。</p>
+          <div class="project-footer">
+            <div class="project-links">
+              <a href="https://github.com/tonvchung/local-api-studio" target="_blank" rel="noopener noreferrer">源代码 <span aria-hidden="true">↗</span></a>
+              <a href="https://chromewebstore.google.com/detail/local-api-studio/ljpcleiifdjhgiojmfcamfmehjnmnmjc" target="_blank" rel="noopener noreferrer">Chrome <span aria-hidden="true">↗</span></a>
+              <a href="https://microsoftedge.microsoft.com/addons/detail/local-api-studio/mjbkjnidkalfpkmahkbnmlcddomehkan" target="_blank" rel="noopener noreferrer">Edge <span aria-hidden="true">↗</span></a>
+            </div>
+            <a class="version-link" href="https://github.com/tonvchung/local-api-studio/releases/tag/v1.2.1" target="_blank" rel="noopener noreferrer">v1.2.1</a>
           </div>
-          <a class="version-link" href="https://github.com/tonvchung/structured-document-workbench/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">v1.0.0</a>
-        </div>
-      </article>
+        </article>
+
+        <article class="project" aria-labelledby="document-title">
+          <div class="project-heading">
+            <img src="./assets/structured-document-workbench.png" width="58" height="58" alt="结构化文档工作台图标">
+            <div>
+              <h2 id="document-title">结构化文档工作台</h2>
+              <p>JSON / XML 格式化工具</p>
+            </div>
+          </div>
+          <p class="project-description">粘贴 JSON、XML 或混着日志的文本，即可提取并格式化。支持文档树、搜索、复制和最近 20 次历史记录。</p>
+          <div class="project-footer">
+            <div class="project-links">
+              <a href="https://github.com/tonvchung/structured-document-workbench" target="_blank" rel="noopener noreferrer">源代码 <span aria-hidden="true">↗</span></a>
+              <a href="https://chromewebstore.google.com/detail/%E7%BB%93%E6%9E%84%E5%8C%96%E6%96%87%E6%A1%A3%E5%B7%A5%E4%BD%9C%E5%8F%B0/kefpohdppnnoelcfggbhepdanjodgpoc" target="_blank" rel="noopener noreferrer">Chrome <span aria-hidden="true">↗</span></a>
+              <a href="https://microsoftedge.microsoft.com/addons/detail/%E7%BB%93%E6%9E%84%E5%8C%96%E6%96%87%E6%A1%A3%E5%B7%A5%E4%BD%9C%E5%8F%B0/lgappabghgabcpnpbbliphfhdceioflp" target="_blank" rel="noopener noreferrer">Edge <span aria-hidden="true">↗</span></a>
+            </div>
+            <a class="version-link" href="https://github.com/tonvchung/structured-document-workbench/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">v1.0.0</a>
+          </div>
+        </article>
+
+        <article class="project" aria-labelledby="readlater-title">
+          <div class="project-heading">
+            <img src="./assets/readlater-todo.png" width="58" height="58" alt="稍后看-待办图标">
+            <div>
+              <h2 id="readlater-title">稍后看-待办</h2>
+              <p>网页收藏与待办管理</p>
+            </div>
+          </div>
+          <p class="project-description">右键收藏网页、选中文字和视频时间点，在侧边栏管理待办与标签。支持浏览器同步及 JSON 备份。</p>
+          <div class="project-footer">
+            <div class="project-links">
+              <a href="https://microsoftedge.microsoft.com/addons/detail/admenphfgjkbnlffpndblmfiihnjfgdm" target="_blank" rel="noopener noreferrer">Edge <span aria-hidden="true">↗</span></a>
+            </div>
+            <span class="version-link">v1.1.0</span>
+          </div>
+        </article>
+      </section>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="footer-content">
       <span>© 2026 Tonvchung</span>
-      <a href="https://github.com/tonvchung?tab=repositories" target="_blank" rel="noopener noreferrer">更多项目 ↗</a>
+      <span>少一点切换，多一点专注。</span>
     </div>
   </footer>
 </body>
