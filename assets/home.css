@@ -44,13 +44,13 @@ a:hover span[aria-hidden="true"] { transform: translate(1px, -1px); }
 main { display: grid; min-height: calc(100dvh - 157px); padding-block: 56px 64px; align-content: center; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .project-list { overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: var(--panel-shadow); }
-.project { display: grid; min-width: 0; grid-template-columns: 240px minmax(0, 1fr); gap: 14px 40px; align-items: center; padding: 32px; border-top: 1px solid var(--line); transition: background-color 160ms ease-out; }
+.project { display: grid; min-width: 0; grid-template-columns: 280px minmax(0, 1fr); gap: 14px 40px; align-items: center; padding: 32px; border-top: 1px solid var(--line); transition: background-color 160ms ease-out; }
 .project:first-child { border-top: 0; }
 .project:hover, .project:focus-within { background: var(--background); }
 .project-heading { display: flex; min-width: 0; grid-row: 1 / span 2; align-items: center; gap: 14px; }
 .project-heading img { width: 52px; height: 52px; flex: 0 0 auto; border-radius: 13px; box-shadow: var(--icon-shadow); transition: transform 160ms ease-out; }
 .project:hover .project-heading img, .project:focus-within .project-heading img { transform: scale(1.04); }
-.project-heading h2 { font-size: 19px; font-weight: 680; line-height: 1.4; letter-spacing: -0.02em; overflow-wrap: anywhere; transition: color 160ms ease-out; }
+.project-heading h2 { font-size: 19px; font-weight: 680; line-height: 1.4; letter-spacing: -0.02em; white-space: nowrap; transition: color 160ms ease-out; }
 .project:hover .project-heading h2 { color: var(--accent); }
 .project-heading p { margin-top: 3px; color: var(--muted); font-size: 12px; }
 .project-description { grid-column: 2; max-width: 65ch; color: var(--muted); font-size: 15px; line-height: 1.8; }
@@ -64,7 +64,7 @@ main { display: grid; min-height: calc(100dvh - 157px); padding-block: 56px 64px
 .footer-content { display: flex; min-height: 80px; align-items: center; justify-content: space-between; gap: 24px; color: var(--muted); font-size: 13px; }
 
 @media (max-width: 1080px) {
-  .project { grid-template-columns: 200px minmax(0, 1fr); gap: 12px 28px; padding: 28px 24px; }
+  .project { grid-template-columns: 250px minmax(0, 1fr); gap: 12px 28px; padding: 28px 24px; }
   .project-links { gap: 16px; }
 }
 
